@@ -16,12 +16,6 @@
   <a href="mailto:contact@cocomatrix.cn"><img src="https://img.shields.io/badge/Contact-57606a?style=flat" alt="Contact"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/build-demonstration.jpg" width="32%" alt="Robot folds a triangle, then folds it in half"></a>
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/build-guidance.jpg" width="32%" alt="Person moves a coaster; robot places the cup on it"></a>
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/build-robots.jpg" width="32%" alt="Simulated arms, wheeled robot and humanoid sweep scraps into a dustpan"></a>
-</p>
-
 ## About
 
 COCO Matrix is a robotics company in Shanghai, China, founded in 2026. **We think. We build. We ship. We care.** Instead of enumerating the vast physical world in advance, we believe robots should adapt and learn as they do, so in-context learning is our direction: models that learn from demonstrations, their own attempts and human guidance, without retraining for each task.
