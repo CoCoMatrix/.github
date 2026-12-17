@@ -13,8 +13,6 @@
 <p align="center">
   <a href="https://www.ccmtrx.com/"><img src="https://img.shields.io/badge/Website-57606a?style=flat" alt="Website"></a>
   <a href="https://www.ccmtrx.com/research/"><img src="https://img.shields.io/badge/Research-57606a?style=flat" alt="Research"></a>
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://img.shields.io/badge/CO01-57606a?style=flat" alt="CO01"></a>
-  <a href="https://github.com/CoCoMatrix/XSteer"><img src="https://img.shields.io/badge/XSteer-57606a?style=flat" alt="XSteer"></a>
   <a href="mailto:contact@cocomatrix.cn"><img src="https://img.shields.io/badge/Contact-57606a?style=flat" alt="Contact"></a>
 </p>
 
