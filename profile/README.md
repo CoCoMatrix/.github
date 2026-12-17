@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.ccmtrx.com/media/org-profile/logo-white.png">
-    <img src="https://www.ccmtrx.com/media/org-profile/logo-color.png" width="320" alt="COCO Matrix">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/logo-white.png">
+    <img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/logo-color.png" width="320" alt="COCO Matrix">
   </picture>
 </p>
 
@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://www.ccmtrx.com/media/org-profile/build-demonstration.jpg" width="32%" alt="Robot folds a triangle, then folds it in half"></a>
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://www.ccmtrx.com/media/org-profile/build-guidance.jpg" width="32%" alt="Person moves a coaster; robot places the cup on it"></a>
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://www.ccmtrx.com/media/org-profile/build-robots.jpg" width="32%" alt="Simulated arms, wheeled robot and humanoid sweep scraps into a dustpan"></a>
+  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/build-demonstration.jpg" width="32%" alt="Robot folds a triangle, then folds it in half"></a>
+  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/build-guidance.jpg" width="32%" alt="Person moves a coaster; robot places the cup on it"></a>
+  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/build-robots.jpg" width="32%" alt="Simulated arms, wheeled robot and humanoid sweep scraps into a dustpan"></a>
 </p>
 
 ## About
@@ -33,7 +33,7 @@ COCO Matrix is a robotics company in Shanghai, China, founded in 2026. **We thin
 ### [CO01 — Experience is the prompt](https://www.ccmtrx.com/research/co01/)
 
 <p align="center">
-  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://www.ccmtrx.com/media/org-profile/film-teaser.jpg" width="70%" alt="CO01 — Experience is the prompt"></a>
+  <a href="https://www.ccmtrx.com/research/co01/"><img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/film-teaser.jpg" width="70%" alt="CO01 — Experience is the prompt"></a>
 </p>
 
 A robot foundation model that learns in context from demonstrations, its own attempts and guidance, with no task-specific retraining. October 2026 · [Read the post →](https://www.ccmtrx.com/research/co01/)
@@ -64,8 +64,8 @@ We are hiring in data, model training and product, in Shanghai, China.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.ccmtrx.com/media/org-profile/logo-white.png">
-    <img src="https://www.ccmtrx.com/media/org-profile/logo-color.png" width="150" alt="COCO Matrix">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/logo-white.png">
+    <img src="https://raw.githubusercontent.com/CoCoMatrix/.github/main/profile/assets/logo-color.png" width="150" alt="COCO Matrix">
   </picture>
 </p>
 
